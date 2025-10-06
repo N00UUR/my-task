@@ -1,23 +1,40 @@
-import logo from './logo.svg';
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="my-task">
+      <p>My Task</p>
+      <p>This is my task for today.</p>
+      <p>Have a great day!</p>
+      <p>Stay productive and focused.</p>
+      <p>Keep pushing forward!</p>
+      <section>
+        <h2>Task Details</h2>
+        <p>Here are the details of my task:</p>
+        <ul>
+          <li>Task 1: Complete the project report</li>
+          
+          <li>Task 2: Attend the team meeting</li>
+          <li>Task 3: Review pull requests</li>
+          <li>Task 1: Complete the project report</li>
+          <li>Task 2: Attend the team meeting</li>
+          <li>Task 3: Review pull requests</li>
+          <li>Task 1: Complete the project report</li>
+          <li>Task 2: Attend the team meeting</li>
+          <li>Task 3: Review pull requests</li>
+          <li>Task 1: Complete the project report</li>
+          <li>Task 2: Attend the team meeting</li>
+          <li>Task 3: Review pull requests</li>
+          <li>Task 1: Complete the project report</li>
+          <li>Task 2: Attend the team meeting</li>
+          <li>Task 3: Review pull requests</li>
+        </ul>
+        <p>My Task</p>
+      <p>This is my task for today.</p>
+      <p>Have a great day!</p>
+      <p>Stay productive and focused.</p>
+      <p>Keep pushing forward!</p>
+      </section>
     </div>
   );
 }
